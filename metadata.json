@@ -1,0 +1,5 @@
+{
+  "name": "University Timetable Scheduler",
+  "description": "A web application to automatically generate and manage university course schedules using an optimization engine. Features drag-and-drop editing, multi-view calendars, and export functionalities.",
+  "requestFramePermissions": []
+}
